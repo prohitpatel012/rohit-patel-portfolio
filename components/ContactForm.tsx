@@ -22,7 +22,7 @@ export default function ContactForm() {
     return (
         <form onSubmit={handleSubmit} className="max-w-xl mx-auto space-y-6">
             <div className="space-y-2">
-                <label htmlFor="name" className="text-sm font-medium text-gray-300">Name</label>
+                <label htmlFor="name" className="text-sm font-medium text-gray-300">Full Name</label>
                 <input
                     type="text"
                     id="name"
@@ -42,7 +42,7 @@ export default function ContactForm() {
                 />
             </div>
             <div className="space-y-2">
-                <label htmlFor="message" className="text-sm font-medium text-gray-300">Message</label>
+                <label htmlFor="message" className="text-sm font-medium text-gray-300">Project Details</label>
                 <textarea
                     id="message"
                     required

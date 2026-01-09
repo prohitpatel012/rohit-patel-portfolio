@@ -1,16 +1,17 @@
 
 export const portfolioData = {
     personalInfo: {
-        name: "Alex Morgan",
-        role: "Creative Developer & UX Designer",
-        tagline: "Building digital experiences that blend art and technology.",
-        description: "I am a passionate developer with a knack for creating immersive web applications. With a background in design and engineering, I bridge the gap between aesthetics and functionality.",
-        email: "alex.morgan@example.com",
+        name: "Rohit Patel",
+        role: "FullStack Engineer",
+        tagline: "Building scalable, high-performance web experiences. ",
+        description: "I am a results-driven frontend engineer specializing in Next.js and modern web technologies. I build fast, scalable, and maintainable applications with a strong focus on user experience, performance, and clean architecture. I enjoy turning complex business requirements into intuitive digital products.",
+        email: "prhoitpatel.012@gmail.com",
         socials: {
-            github: "https://github.com",
-            linkedin: "https://linkedin.com",
-            twitter: "https://twitter.com",
+            github: "https://github.com/prohitpatel012",
+            linkedin: "https://linkedin.com/in/prohitpatel0https://x.com/home12",
+            twitter: "https://x.com/home",
         }
+
     },
     skills: [
         { name: "React", level: 95, category: "Frontend" },
@@ -21,50 +22,46 @@ export const portfolioData = {
         { name: "Three.js", level: 70, category: "3D" },
         { name: "Figma", level: 85, category: "Design" },
         { name: "PostgreSQL", level: 75, category: "Database" },
+        { name: "Mongo DB", level: 90, category: "Database" },
+        { name: "Prisma", level: 90, category: "Database" },
     ],
     projects: [
         {
             id: 1,
-            title: "Neon Nexus",
+            title: "animix ui Component hub",
             description: "A futuristic dashboard for managing IoT devices with real-time data visualization.",
-            techStack: ["React", "D3.js", "WebSockets"],
-            image: "/placeholder-project-1.jpg", // You'll need to replace these or I can generate placeholders
-            link: "#",
-            github: "#"
+            techStack: ["React", "Next JS", "Motion", "TailWind CSS", "TypeScript"],
+            image: "/animix-ui.png", // You'll need to replace these or I can generate placeholders
+            link: "https://animix-nu.vercel.app/",
+            github: "https://github.com/prohitpatel012/animix-ui"
         },
         {
             id: 2,
-            title: "Ethereal Commerce",
+            title: "Tretomodalshop",
             description: "An e-commerce platform focusing on minimalist design and seamless user flows.",
-            techStack: ["Next.js", "Stripe", "Prisma"],
-            image: "/placeholder-project-2.jpg",
-            link: "#",
-            github: "#"
+            techStack: ["Next.js", "Stripe", "Prisma", "neon db", "tailwind css", "typescript", "node js", "react"],
+            image: "/tretomodalshop.png",
+            link: "https://tretomodalshop.vercel.app/",
+            github: "https://github.com/prohitpatel012/tretomodalshop"
         },
         {
             id: 3,
-            title: "Audio Phonic",
-            description: "A collaborative music production tool specifically for browser-based mixing.",
-            techStack: ["Vue", "Web Audio API", "Firebase"],
-            image: "/placeholder-project-3.jpg",
-            link: "#",
-            github: "#"
+            title: "Fitness App",
+            description: "A fitness app that helps users track their workouts and progress.",
+            techStack: ["Next.js", "Stripe", "Prisma", "neon db", "tailwind css", "typescript", "node js", "react"],
+            image: "/fitnessapp.png",
+            link: "https://fitnessapp.vercel.app/",
+            github: "https://github.com/prohitpatel012/fitnessapp"
         }
     ],
     experience: [
         {
             id: 1,
-            role: "Senior Frontend Engineer",
-            company: "TechFlow Systems",
-            duration: "2021 - Present",
+            role: "Senior Full Stack Engineer",
+            company: "Tata Consultancy Services",
+            duration: "2020 to Present",
             description: "Leading the frontend team in rebuilding the core product dashboard using Micro-frontends architecture."
         },
-        {
-            id: 2,
-            role: "UI/UX Developer",
-            company: "Creative Pulse",
-            duration: "2019 - 2021",
-            description: "Collaborated with designers to implement pixel-perfect user interfaces for high-profile clients."
-        }
+
     ]
 };

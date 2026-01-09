@@ -24,34 +24,61 @@ export default function ProjectCard({ project, index }: ProjectProps) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: index * 0.1 }}
-            className="group relative rounded-2xl overflow-hidden bg-white/5 border border-white/10 hover:border-indigo-500/50 transition-all duration-300"
+            className="group rounded-2xl overflow-hidden bg-white/5 border border-white/10 hover:border-indigo-500/50 transition-all duration-300"
         >
-            {/* Image Placeholder */}
-            <div className="relative h-48 w-full bg-linear-to-br from-indigo-900 to-slate-900 overflow-hidden">
-                <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors" />
+            {/* Image */}
+            <div className="relative h-48 w-full overflow-hidden">
+                {project.image ? (
+                    <Image
+                        src={project.image}
+                        alt={project.title}
+                        fill
+                        className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                ) : (
+                    <div className="h-full w-full bg-gradient-to-br from-indigo-900 to-slate-900 flex items-center justify-center">
+                        <span className="text-white/10 text-3xl font-bold uppercase tracking-widest select-none">
+                            {project.title}
+                        </span>
+                    </div>
+                )}
 
-                {/* Placeholder text if no image - normally you'd use next/image here */}
-                <div className="absolute inset-0 flex items-center justify-center text-white/10 text-4xl font-bold uppercase tracking-widest select-none">
-                    {project.title}
-                </div>
+                {/* Overlay */}
+                <div className="absolute inset-0 bg-black/30 group-hover:bg-black/50 transition-colors" />
             </div>
 
+            {/* Content */}
             <div className="p-6">
                 <div className="flex items-start justify-between mb-4">
-                    <h3 className="text-2xl font-bold text-white group-hover:text-indigo-400 transition-colors">
+                    <h3 className="text-xl font-semibold text-white group-hover:text-indigo-400 transition-colors">
                         {project.title}
                     </h3>
+
                     <div className="flex gap-3">
-                        <a href={project.github} className="text-gray-400 hover:text-white transition-colors" target="_blank" rel="noopener noreferrer">
-                            <Github size={20} />
-                        </a>
-                        <a href={project.link} className="text-gray-400 hover:text-white transition-colors" target="_blank" rel="noopener noreferrer">
-                            <ExternalLink size={20} />
-                        </a>
+                        {project.github && (
+                            <a
+                                href={project.github}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="text-gray-400 hover:text-white transition-colors"
+                            >
+                                <Github size={18} />
+                            </a>
+                        )}
+                        {project.link && (
+                            <a
+                                href={project.link}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="text-gray-400 hover:text-white transition-colors"
+                            >
+                                <ExternalLink size={18} />
+                            </a>
+                        )}
                     </div>
                 </div>
 
-                <p className="text-gray-400 mb-6 line-clamp-3">
+                <p className="text-gray-400 mb-5 text-sm leading-relaxed line-clamp-3">
                     {project.description}
                 </p>
 

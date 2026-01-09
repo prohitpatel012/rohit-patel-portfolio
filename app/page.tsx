@@ -67,8 +67,8 @@ export default function Home() {
 
       <Section
         id="contact"
-        title="Get In Touch"
-        subtitle="Have a project in mind or just want to say hi? I'd love to hear from you."
+        title="Hire me for Freelance available between 06:30 AM IST to 10 PM IST Every Day"
+        subtitle="I'm available for freelance work and can help you bring your ideas to life."
       >
         <ContactForm />
       </Section>

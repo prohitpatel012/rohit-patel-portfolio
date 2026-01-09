@@ -32,7 +32,7 @@ export default function Hero({ data }: HeroProps) {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8 }}
                 >
-                    <span className="inline-block py-1 px-3 rounded-full bg-white/10 border border-white/20 text-sm mb-6 text-indigo-300">
+                    <span className="inline-block py-1 px-3 rounded-full bg-white/10 border border-white/20 text-sm mb-6 text-white ">
                         Available for freelance work
                     </span>
                     <h1 className="text-5xl md:text-7xl font-bold mb-6 tracking-tight">
@@ -48,13 +48,13 @@ export default function Hero({ data }: HeroProps) {
                     <div className="flex flex-col md:flex-row items-center justify-center gap-4 mb-12">
                         <Link
                             href="#projects"
-                            className="px-8 py-3 rounded-full bg-indigo-600 hover:bg-indigo-700 text-white font-medium transition-all hover:scale-105 flex items-center gap-2"
+                            className="px-8 py-3 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white font-medium transition-all hover:scale-105 flex items-center gap-2"
                         >
                             View Work <ArrowRight size={18} />
                         </Link>
                         <Link
                             href="#contact"
-                            className="px-8 py-3 rounded-full bg-white/10 hover:bg-white/20 border border-white/10 text-white font-medium transition-all hover:scale-105"
+                            className="px-8 py-3 rounded-lg bg-white/10 hover:bg-white/20 border border-white/10 text-white font-medium transition-all hover:scale-105"
                         >
                             Contact Me
                         </Link>

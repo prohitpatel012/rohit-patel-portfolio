@@ -38,7 +38,7 @@ export default function Navbar() {
         >
             <div className="container mx-auto px-6 flex items-center justify-between">
                 <Link href="/" className="text-2xl font-bold bg-clip-text text-transparent bg-linear-to-r from-indigo-400 to-purple-400">
-                    AM
+                    RP
                 </Link>
 
                 {/* Desktop Menu */}
