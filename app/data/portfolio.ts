@@ -1,9 +1,9 @@
 
 export const portfolioData = {
     personalInfo: {
-        name: "Rohit Patel",
-        role: "FullStack Engineer",
-        tagline: "Building scalable, high-performance web experiences. ",
+        name: "ROHIT PATEL",
+        role: "FullStack Engineer and AI Enginner",
+        tagline: "Building scalable, high-performance web experiences.  upgraded skiils to build Apps",
         description: "I am a results-driven frontend engineer specializing in Next.js and modern web technologies. I build fast, scalable, and maintainable applications with a strong focus on user experience, performance, and clean architecture. I enjoy turning complex business requirements into intuitive digital products.",
         email: "prhoitpatel.012@gmail.com",
         socials: {
@@ -62,6 +62,7 @@ export const portfolioData = {
             duration: "2020 to Present",
             description: "Leading the frontend team in rebuilding the core product dashboard using Micro-frontends architecture."
         },
+        
 
     ]
 };
